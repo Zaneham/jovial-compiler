@@ -7,6 +7,8 @@ I wrote this whilst learning Rust (mistake) and kind of applied a tutorial which
 
 So please watch out for the rewrite (I've also done a version of this in OCaml but thats neither here nor there)
 
+**UPDATE** https://github.com/Zaneham/skyhawk is the alternate JOVIAL compiler so now there's not one, but TWO of them!
+
 ## What is JOVIAL?
 
 JOVIAL (Jules' Own Version of the International Algebraic Language) was created in 1959 because apparently FORTRAN wasn't violent enough. It was used extensively in:
