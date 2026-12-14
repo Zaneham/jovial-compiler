@@ -170,7 +170,7 @@ It runs. On your modern computer. In native code. A language designed when compu
 │       ↓                                                     │
 │  Semantic Analysis → Symbol Table, Type Checking            │
 │       ↓                                                     │
-│  LLVM Codegen (inkwell) → LLVM IR                          │
+│  LLVM Codegen (inkwell) → LLVM IR                           │
 │       ↓                                                     │
 │  LLVM Backend → Native Object File                          │
 │       ↓                                                     │
